@@ -6,9 +6,9 @@ window.ListenerCard = (function () {
   var CHECKIN = 'https://oscarmontoyamusic.com/check-in?c=';
   // What is printed on the card, in the language the listener picks.
   var TEXT = {
-    en: { title: 'LISTENER CARD', name: 'name', no: 'listener no.', since: 'on air since', scan: 'SCAN AT SHOWS' },
-    es: { title: 'CARNET DE OYENTE', name: 'nombre', no: 'oyente n.\u00ba', since: 'en antena desde', scan: 'ESCAN\u00c9ALO EN CADA SHOW' },
-    ca: { title: "CARNET D'OIENT", name: 'nom', no: 'oient n\u00fam.', since: 'en antena des de', scan: "ESCANEJA'L A CADA SHOW" }
+    en: { title: 'LISTENER CARD', name: 'name', no: 'listener no.', since: 'member since', scan: 'SCAN AT SHOWS' },
+    es: { title: 'CARNET DE OYENTE', name: 'nombre', no: 'oyente n.\u00ba', since: 'miembro desde', scan: 'ESCAN\u00c9ALO EN CADA SHOW' },
+    ca: { title: "CARNET D'OIENT", name: 'nom', no: 'oient n\u00fam.', since: 'membre des de', scan: "ESCANEJA'L A CADA SHOW" }
   };
 
   function image(src) {
@@ -84,7 +84,7 @@ window.ListenerCard = (function () {
     var t = TEXT[d.lang] || TEXT.en;
     var black = '900 # ' + COND, slant = 'italic 800 # ' + COND, label = 'italic 400 # ' + SERIF;
     return Promise.all([
-      image('logo-orange.svg'), image('montoya-radio.png'), image(d.photo),
+      image('logo-orange.svg'), image('montoya-club.png'), image(d.photo),
       document.fonts.load('900 76px ' + COND), document.fonts.load('italic 800 28px ' + COND),
       document.fonts.load('italic 400 36px ' + SERIF)
     ]).then(function (r) {
