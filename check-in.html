@@ -130,7 +130,7 @@ summary .s{font-size:24px;color:#CF5407;margin-left:10px;text-transform:none;whi
 .cardin>div{position:absolute;line-height:1;white-space:nowrap}
 .cardin .lab{font-family:'Instrument Serif',serif;font-style:italic;font-size:3.429cqw;color:#AE4503}
 .cardin .val{font-family:'Barlow Condensed',sans-serif;font-weight:900;text-transform:uppercase;color:#16253B}
-.cardin .nm{left:34.857cqw;width:38.8cqw;font-size:6.476cqw;line-height:1.02;overflow:hidden}
+.cardin .nm{left:40.381cqw;width:30.476cqw;font-size:6.476cqw;line-height:1.02;overflow:hidden}
 .cardin .ph{opacity:.28}
 .lcf{background-color:#F6EFE1;color:#111010;border-radius:24px;padding:34px 36px 30px;position:relative}
 .lcf h2{font-size:68px;margin:0 0 22px}
@@ -366,7 +366,7 @@ html[lang=ca] .cin h1{font-size:min(92px,21vw)}
 <p id="x"></p>
 <label class="fld" id="ev" hidden><span>Tonight's show</span><input id="evn" type="text" maxlength="60" value="" placeholder="Venue or show"></label>
 <button type="button" class="b fk" id="mk" hidden>Make missing cards</button>
-<p id="j" hidden><a href="listener-card.html">Get your Listener Card</a></p>
+<p id="j" hidden><a href="montoya-club.html">Join Montoya Club</a></p>
 <p class="ask-us">Questions about your card?<br><a href="mailto:montoyaclub@oscarmontoyamusic.com">montoyaclub@oscarmontoyamusic.com</a></p>
 </div></main></div>
 </div>
@@ -394,7 +394,7 @@ show(r.already?'Already in':'Checked in','Shows attended: '+r.events+won,r.numbe
 else if(r.error==='key')lost();else show('Card not found','This QR is not on the list.')}).catch(offline)}
 else if(code){show('Montoya Club','Looking it up…');
 post({action:'status',code:code}).then(function(r){
-if(r.ok){show('Listener','Shows attended: '+r.events+'. Get this card scanned at the next show: the more you come, the more you get.',r.number);
+if(r.ok){show('Member','Shows attended: '+r.events+'. Get this card scanned at the next show: the more you come, the more you get.',r.number);
 $('j').firstChild.textContent='See the rewards';$('j').hidden=false}
 else{show('Card not found','This QR is not on the list.');$('j').hidden=false}}).catch(offline)}
 else if(key){staff();show('Ready','This phone can check people in: scan a card with the camera.');

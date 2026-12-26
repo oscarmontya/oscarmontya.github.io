@@ -1,4 +1,4 @@
-/* Draws a Listener Card ready to print: 1050 x 660 px is a card (88.9 x 55.9 mm) at 300 dpi.
+/* Draws a Montoya Club card ready to print: 1050 x 660 px is a card (88.9 x 55.9 mm) at 300 dpi.
    Needs qr.js (qrcode-generator, MIT) and the web fonts of the page. */
 window.ListenerCard = (function () {
   var ORANGE = '#CF5407', CREAM = '#F6EFE1', DENIM = '#16253B', RUST = '#AE4503';
@@ -6,9 +6,9 @@ window.ListenerCard = (function () {
   var CHECKIN = 'https://oscarmontoyamusic.com/check-in?c=';
   // What is printed on the card, in the language the listener picks.
   var TEXT = {
-    en: { title: 'LISTENER CARD', name: 'name', no: 'listener no.', since: 'member since', scan: 'SCAN AT SHOWS' },
-    es: { title: 'CARNET DE OYENTE', name: 'nombre', no: 'oyente n.\u00ba', since: 'miembro desde', scan: 'ESCAN\u00c9ALO EN CADA SHOW' },
-    ca: { title: "CARNET D'OIENT", name: 'nom', no: 'oient n\u00fam.', since: 'membre des de', scan: "ESCANEJA'L A CADA SHOW" }
+    en: { name: 'name', no: 'member no.', since: 'member since', scan: 'SCAN AT SHOWS' },
+    es: { name: 'nombre', no: 'socio n.\u00ba', since: 'socio desde', scan: 'ESCAN\u00c9ALO EN CADA SHOW' },
+    ca: { name: 'nom', no: 'soci n\u00fam.', since: 'soci des de', scan: "ESCANEJA'L A CADA SHOW" }
   };
 
   function image(src) {
@@ -84,7 +84,7 @@ window.ListenerCard = (function () {
     var t = TEXT[d.lang] || TEXT.en;
     var black = '900 # ' + COND, slant = 'italic 800 # ' + COND, label = 'italic 400 # ' + SERIF;
     return Promise.all([
-      image('logo-orange.svg'), image('montoya-club.png'), image(d.photo),
+      image('logo-denim.svg'), image('montoya-club-orange.png'), image(d.photo),
       document.fonts.load('900 76px ' + COND), document.fonts.load('italic 800 28px ' + COND),
       document.fonts.load('italic 400 36px ' + SERIF)
     ]).then(function (r) {
@@ -94,36 +94,39 @@ window.ListenerCard = (function () {
       var x = c.getContext('2d');
       x.fillStyle = CREAM;
       x.fillRect(0, 0, 1050, 660);
-      x.drawImage(r[0], 56, 32, 360, 171);
-      write(x, t.title, 994, 74, 76, black, DENIM, 'right', 540);
+      x.drawImage(r[1], 472, 24, 494, 494 * r[1].naturalHeight / r[1].naturalWidth);
 
       x.save();
-      rounded(x, 56, 232, 270, 360, 18);
+      rounded(x, 44, 42, 340, 552, 20);
       x.clip();
-      x.drawImage(portrait(r[2], 270, 360), 56, 232);
+      x.drawImage(portrait(r[2], 340, 552), 44, 42);
       x.restore();
       x.lineWidth = 4;
       x.strokeStyle = DENIM;
-      rounded(x, 58, 234, 266, 356, 16);
+      rounded(x, 46, 44, 336, 548, 18);
       x.stroke();
 
-      write(x, t.name, 366, 240, 36, label, RUST);
-      write(x, String(d.first).toUpperCase(), 366, 282, 68, black, DENIM, 'left', 408);
-      write(x, String(d.last).toUpperCase(), 366, 352, 68, black, DENIM, 'left', 408);
-      write(x, t.no, 366, 458, 36, label, RUST, 'left', 190);
-      write(x, String(d.number), 366, 502, 80, black, ORANGE);
-      write(x, t.since, 566, 458, 36, label, RUST, 'left', 190);
-      write(x, String(d.year), 566, 502, 80, black, DENIM);
+      write(x, t.name, 424, 258, 36, label, RUST);
+      write(x, String(d.first).toUpperCase(), 424, 300, 68, black, DENIM, 'left', 320);
+      write(x, String(d.last).toUpperCase(), 424, 370, 68, black, DENIM, 'left', 320);
+      write(x, t.no, 424, 472, 36, label, RUST, 'left', 160);
+      write(x, String(d.number), 424, 516, 80, black, ORANGE);
+      write(x, t.since, 596, 472, 36, label, RUST, 'left', 168);
+      write(x, String(d.year), 596, 516, 80, black, DENIM);
 
       x.fillStyle = '#fff';
-      rounded(x, 794, 240, 200, 200, 16);
+      rounded(x, 770, 250, 236, 236, 18);
       x.fill();
-      rounded(x, 796, 242, 196, 196, 14);
+      rounded(x, 772, 252, 232, 232, 16);
       x.stroke();
-      var q = qrCanvas(d.code, 5);
-      x.drawImage(q, Math.round(894 - q.width / 2), Math.round(340 - q.height / 2));
-      write(x, t.scan, 894, 452, 28, slant, RUST, 'center', 208);
-      x.drawImage(r[1], 844, 530, 150, 150 * r[1].naturalHeight / r[1].naturalWidth);
+      var q = qrCanvas(d.code, 6);
+      x.drawImage(q, Math.round(888 - q.width / 2), Math.round(368 - q.height / 2));
+      write(x, t.scan, 888, 498, 28, slant, RUST, 'center', 236);
+
+      // the artist mark, small and faint, like a watermark
+      x.globalAlpha = 0.55;
+      x.drawImage(r[0], 894, 556, 112, 112 * r[0].naturalHeight / r[0].naturalWidth);
+      x.globalAlpha = 1;
 
       x.fillStyle = ORANGE;
       x.fillRect(0, 636, 750, 24);
