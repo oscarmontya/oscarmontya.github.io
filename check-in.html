@@ -159,6 +159,65 @@ summary .s{font-size:24px;color:#CF5407;margin-left:10px;text-transform:none;whi
 .steps .num{font-size:80px;color:#CF5407;display:block}
 .steps h2{font-size:50px;margin:10px 0}
 .steps p{margin:0}
+.lcp [hidden],.lcp .lcin[hidden]{display:none!important}
+.tabs{display:grid;grid-template-columns:1fr 1fr;gap:6px;background:rgba(17,16,16,.09);padding:6px;border-radius:16px;margin:0 0 24px}
+.tabs button{min-height:48px;border:0;border-radius:11px;background:transparent;color:#111010;font:italic 800 23px/1 'Barlow Condensed',sans-serif;text-transform:uppercase;cursor:pointer}
+.tabs button[aria-selected="true"]{background:#111010;color:#F6EFE1}
+.tabs button:focus-visible,.seg input:focus-visible+span{outline:3px solid #CF5407;outline-offset:2px}
+.lang{margin:0 0 16px}
+.lang>b{display:block;font-family:'Barlow Condensed',sans-serif;font-style:italic;font-weight:800;text-transform:uppercase;font-size:21px;line-height:1.1;margin:0 0 6px}
+.seg{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.seg label{position:relative}
+.seg input{position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:pointer}
+.seg span{display:flex;align-items:center;justify-content:center;min-height:48px;border:2px solid #111010;border-radius:12px;background:#fff;font-weight:700;font-size:16px}
+.seg input:checked+span{background:#111010;color:#F6EFE1}
+.intro{font-size:18px;margin:0 0 16px}
+.lcf input[name="access"]{font:900 34px 'Barlow Condensed',sans-serif;letter-spacing:.08em;text-transform:uppercase;text-align:center}
+.lost{border-top:2px solid rgba(17,16,16,.2);margin-top:26px;padding-top:18px}
+.lost p{margin:0 0 12px}
+.lost .b{width:100%;cursor:pointer}
+.msg.good{color:#111010}
+.done .mycode strong{font-family:'Barlow Condensed',sans-serif;font-weight:900;font-size:32px;letter-spacing:.06em;white-space:nowrap}
+.done .send{margin:0 0 20px}
+.me{padding-top:24px}
+.mehead{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px;margin:0 0 30px}
+.mehead h1{font-size:104px;overflow-wrap:anywhere;min-width:0}
+.mehead .b{cursor:pointer;background:transparent;color:#F6EFE1;border:2px solid #F6EFE1}
+.mein{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:56px;align-items:start}
+.mycard{display:block;width:100%;height:auto;aspect-ratio:1050/660;border-radius:3.4%/5.4%;box-shadow:0 22px 44px rgba(17,16,16,.35);background:#F6EFE1}
+.mein .dl{margin-top:22px}
+.atdoor{display:flex;align-items:center;gap:18px;border-radius:20px;padding:18px;margin-top:22px;color:#111010}
+.atdoor img{flex:none;width:168px;height:168px;background:#fff;border-radius:10px;image-rendering:pixelated}
+.atdoor p{margin:0;font-size:17px;line-height:1.45}
+.total{display:flex;align-items:flex-end;gap:16px;margin:0 0 22px}
+.total .n{font-size:150px;color:#CF5407}
+.total .w{font-size:40px;width:auto;margin:0 0 6px;padding:0}
+.goals,.shows{list-style:none;margin:0;padding:0}
+.goals li{margin:0 0 18px}
+.goals li>div{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:4px 12px}
+.goals b{font-size:30px}
+.goals span{font-weight:700}
+.goals i{display:block;height:14px;border-radius:7px;background:rgba(17,16,16,.12);overflow:hidden;margin:7px 0 0}
+.goals em{display:block;height:100%;background:#CF5407}
+.goals small{display:block;font-size:15px;margin:5px 0 0}
+.stats h2{font-size:44px;margin:30px 0 8px}
+.shows li{display:flex;gap:16px;justify-content:space-between;border-top:2px solid rgba(17,16,16,.2);padding:11px 0}
+.shows span{white-space:nowrap}
+.shows b{text-align:right;overflow-wrap:anywhere;min-width:0}
+.stats .note{font-size:15px;margin:18px 0 0}
+.rew{padding-top:8px;padding-bottom:64px}
+.rew>h2{font-size:96px}
+.rew>.s{font-size:34px;margin:8px 0 30px}
+.stairs{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;align-items:end;list-style:none;margin:0;padding:0}
+.stairs li{display:flex;flex-direction:column;border-radius:20px;padding:26px 24px 28px;min-height:330px;justify-content:flex-start;color:#F6EFE1}
+.stairs .st1{background:#CF5407;color:#111010}
+.stairs .st2{background:#AE4503;min-height:400px}
+.stairs .st3{background:#111010;min-height:470px}
+.stairs .num{font-size:150px}
+.stairs .unit{font-size:30px}
+.stairs h3{font-size:42px;margin:22px 0 8px}
+.stairs p{margin:0;font-size:17px;line-height:1.45}
+.rew .note{margin:20px 0 0;font-weight:700}
 .help{margin-bottom:40px}
 .help>div{border-top:3px solid #111010;padding-top:18px}
 .help h2{font-size:50px;margin:0 0 10px}
@@ -177,7 +236,7 @@ summary .s{font-size:24px;color:#CF5407;margin-left:10px;text-transform:none;whi
 .ckbox h1{font-size:64px}
 .ckbox .ckno{font-size:180px;color:#CF5407;margin:12px 0 0}
 .ckbox .ckname{font-size:44px;margin:4px 0 8px}
-.ckbox p{margin:12px 0 0}
+.ckbox p{margin:12px 0 0;white-space:pre-line}
 .ckbox .fld{text-align:left;margin:24px 0 0}
 .ckbox .b{width:100%;margin-top:12px;cursor:pointer}
 .ckbox [hidden]{display:none}
@@ -253,6 +312,25 @@ nav{order:3}
 .two{grid-template-columns:1fr}
 .done .no{font-size:150px}
 .steps{grid-template-columns:1fr;gap:32px;padding-top:56px;padding-bottom:36px}
+.me{padding-top:12px}
+.mehead h1{font-size:76px}
+.mein{grid-template-columns:1fr;gap:34px}
+.total .n{font-size:120px}
+.total .w{font-size:32px}
+.atdoor{flex-direction:column;text-align:center}
+.lcf.stats h2{font-size:40px}
+.atdoor img{width:230px;height:230px}
+.rew{padding-bottom:44px}
+.rew>h2{font-size:80px}
+.rew>.s{font-size:28px;margin-bottom:22px}
+.stairs{grid-template-columns:1fr;gap:10px}
+.stairs li{padding:20px 20px 22px}
+.stairs li.st1,.stairs li.st2,.stairs li.st3{min-height:0}
+.done .ask-us a{display:block;font-size:16px}
+.stairs .st1{margin-right:48px}
+.stairs .st2{margin-right:24px}
+.stairs .num{font-size:110px}
+.stairs h3{margin-top:14px;font-size:36px}
 .priv{padding-bottom:56px}
 .help a{display:block;font-size:16px}
 }
@@ -292,11 +370,13 @@ function lost(){box.del('lc-key');show('Not authorised','Open your private check
 if(!URL_){show('Listener Card','Check-in is not switched on yet.');return}
 if(code&&key){staff();show('Checking…');
 post({action:'checkin',code:code,key:key,event:box.get('lc-event')||''}).then(function(r){
-if(r.ok)show(r.already?'Already in':'Checked in','Shows attended: '+r.events,r.number,r.name);
+if(r.ok){var won='';if(!r.already){if(r.events%2===0)won+='\nPodcast shout-out earned!';if(r.events===10)won+='\nFree collectible unlocked!';if(r.events===20)won+='\nFree merch unlocked!'}
+show(r.already?'Already in':'Checked in','Shows attended: '+r.events+won,r.number,r.name)}
 else if(r.error==='key')lost();else show('Card not found','This QR is not on the list.')}).catch(offline)}
 else if(code){show('Listener Card','Looking it up…');
 post({action:'status',code:code}).then(function(r){
-if(r.ok)show('Listener','Shows attended: '+r.events+'. Get this card scanned at the next show: the more you come, the more you get.',r.number);
+if(r.ok){show('Listener','Shows attended: '+r.events+'. Get this card scanned at the next show: the more you come, the more you get.',r.number);
+$('j').firstChild.textContent='See the rewards';$('j').hidden=false}
 else{show('Card not found','This QR is not on the list.');$('j').hidden=false}}).catch(offline)}
 else if(key){staff();show('Ready','This phone can check people in: scan a card with the camera.');
 var b=$('mk');b.hidden=false;b.onclick=function(){var made=0;b.disabled=true;b.textContent='Working…';

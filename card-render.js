@@ -4,6 +4,12 @@ window.ListenerCard = (function () {
   var ORANGE = '#CF5407', CREAM = '#F6EFE1', DENIM = '#16253B', RUST = '#AE4503';
   var COND = "'Barlow Condensed', sans-serif", SERIF = "'Instrument Serif', serif";
   var CHECKIN = 'https://oscarmontoyamusic.com/check-in?c=';
+  // What is printed on the card, in the language the listener picks.
+  var TEXT = {
+    en: { title: 'LISTENER CARD', name: 'name', no: 'listener no.', since: 'on air since', scan: 'SCAN AT SHOWS' },
+    es: { title: 'CARNET DE OYENTE', name: 'nombre', no: 'oyente n.\u00ba', since: 'en antena desde', scan: 'ESCAN\u00c9ALO EN CADA SHOW' },
+    ca: { title: "CARNET D'OIENT", name: 'nom', no: 'oient n\u00fam.', since: 'en antena des de', scan: "ESCANEJA'L A CADA SHOW" }
+  };
 
   function image(src) {
     return new Promise(function (ok, no) {
@@ -75,6 +81,7 @@ window.ListenerCard = (function () {
   }
 
   function draw(d) {
+    var t = TEXT[d.lang] || TEXT.en;
     var black = '900 # ' + COND, slant = 'italic 800 # ' + COND, label = 'italic 400 # ' + SERIF;
     return Promise.all([
       image('logo-orange.svg'), image('montoya-radio.png'), image(d.photo),
@@ -88,7 +95,7 @@ window.ListenerCard = (function () {
       x.fillStyle = CREAM;
       x.fillRect(0, 0, 1050, 660);
       x.drawImage(r[0], 56, 32, 360, 171);
-      write(x, 'LISTENER CARD', 994, 74, 76, black, DENIM, 'right');
+      write(x, t.title, 994, 74, 76, black, DENIM, 'right', 540);
 
       x.save();
       rounded(x, 56, 232, 270, 360, 18);
@@ -100,12 +107,12 @@ window.ListenerCard = (function () {
       rounded(x, 58, 234, 266, 356, 16);
       x.stroke();
 
-      write(x, 'name', 366, 240, 36, label, RUST);
+      write(x, t.name, 366, 240, 36, label, RUST);
       write(x, String(d.first).toUpperCase(), 366, 282, 68, black, DENIM, 'left', 408);
       write(x, String(d.last).toUpperCase(), 366, 352, 68, black, DENIM, 'left', 408);
-      write(x, 'listener no.', 366, 458, 36, label, RUST);
+      write(x, t.no, 366, 458, 36, label, RUST, 'left', 190);
       write(x, String(d.number), 366, 502, 80, black, ORANGE);
-      write(x, 'on air since', 566, 458, 36, label, RUST);
+      write(x, t.since, 566, 458, 36, label, RUST, 'left', 190);
       write(x, String(d.year), 566, 502, 80, black, DENIM);
 
       x.fillStyle = '#fff';
@@ -115,7 +122,7 @@ window.ListenerCard = (function () {
       x.stroke();
       var q = qrCanvas(d.code, 5);
       x.drawImage(q, Math.round(894 - q.width / 2), Math.round(340 - q.height / 2));
-      write(x, 'SCAN AT SHOWS', 894, 452, 28, slant, RUST, 'center');
+      write(x, t.scan, 894, 452, 28, slant, RUST, 'center', 208);
       x.drawImage(r[1], 844, 530, 150, 150 * r[1].naturalHeight / r[1].naturalWidth);
 
       x.fillStyle = ORANGE;
@@ -127,6 +134,7 @@ window.ListenerCard = (function () {
   }
 
   return {
+    text: TEXT,
     draw: draw,
     qrImage: function (code) { return qrCanvas(code, 8).toDataURL('image/png'); }
   };

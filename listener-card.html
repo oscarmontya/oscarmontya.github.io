@@ -159,6 +159,65 @@ summary .s{font-size:24px;color:#CF5407;margin-left:10px;text-transform:none;whi
 .steps .num{font-size:80px;color:#CF5407;display:block}
 .steps h2{font-size:50px;margin:10px 0}
 .steps p{margin:0}
+.lcp [hidden],.lcp .lcin[hidden]{display:none!important}
+.tabs{display:grid;grid-template-columns:1fr 1fr;gap:6px;background:rgba(17,16,16,.09);padding:6px;border-radius:16px;margin:0 0 24px}
+.tabs button{min-height:48px;border:0;border-radius:11px;background:transparent;color:#111010;font:italic 800 23px/1 'Barlow Condensed',sans-serif;text-transform:uppercase;cursor:pointer}
+.tabs button[aria-selected="true"]{background:#111010;color:#F6EFE1}
+.tabs button:focus-visible,.seg input:focus-visible+span{outline:3px solid #CF5407;outline-offset:2px}
+.lang{margin:0 0 16px}
+.lang>b{display:block;font-family:'Barlow Condensed',sans-serif;font-style:italic;font-weight:800;text-transform:uppercase;font-size:21px;line-height:1.1;margin:0 0 6px}
+.seg{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.seg label{position:relative}
+.seg input{position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:pointer}
+.seg span{display:flex;align-items:center;justify-content:center;min-height:48px;border:2px solid #111010;border-radius:12px;background:#fff;font-weight:700;font-size:16px}
+.seg input:checked+span{background:#111010;color:#F6EFE1}
+.intro{font-size:18px;margin:0 0 16px}
+.lcf input[name="access"]{font:900 34px 'Barlow Condensed',sans-serif;letter-spacing:.08em;text-transform:uppercase;text-align:center}
+.lost{border-top:2px solid rgba(17,16,16,.2);margin-top:26px;padding-top:18px}
+.lost p{margin:0 0 12px}
+.lost .b{width:100%;cursor:pointer}
+.msg.good{color:#111010}
+.done .mycode strong{font-family:'Barlow Condensed',sans-serif;font-weight:900;font-size:32px;letter-spacing:.06em;white-space:nowrap}
+.done .send{margin:0 0 20px}
+.me{padding-top:24px}
+.mehead{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px;margin:0 0 30px}
+.mehead h1{font-size:104px;overflow-wrap:anywhere;min-width:0}
+.mehead .b{cursor:pointer;background:transparent;color:#F6EFE1;border:2px solid #F6EFE1}
+.mein{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:56px;align-items:start}
+.mycard{display:block;width:100%;height:auto;aspect-ratio:1050/660;border-radius:3.4%/5.4%;box-shadow:0 22px 44px rgba(17,16,16,.35);background:#F6EFE1}
+.mein .dl{margin-top:22px}
+.atdoor{display:flex;align-items:center;gap:18px;border-radius:20px;padding:18px;margin-top:22px;color:#111010}
+.atdoor img{flex:none;width:168px;height:168px;background:#fff;border-radius:10px;image-rendering:pixelated}
+.atdoor p{margin:0;font-size:17px;line-height:1.45}
+.total{display:flex;align-items:flex-end;gap:16px;margin:0 0 22px}
+.total .n{font-size:150px;color:#CF5407}
+.total .w{font-size:40px;width:auto;margin:0 0 6px;padding:0}
+.goals,.shows{list-style:none;margin:0;padding:0}
+.goals li{margin:0 0 18px}
+.goals li>div{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:4px 12px}
+.goals b{font-size:30px}
+.goals span{font-weight:700}
+.goals i{display:block;height:14px;border-radius:7px;background:rgba(17,16,16,.12);overflow:hidden;margin:7px 0 0}
+.goals em{display:block;height:100%;background:#CF5407}
+.goals small{display:block;font-size:15px;margin:5px 0 0}
+.stats h2{font-size:44px;margin:30px 0 8px}
+.shows li{display:flex;gap:16px;justify-content:space-between;border-top:2px solid rgba(17,16,16,.2);padding:11px 0}
+.shows span{white-space:nowrap}
+.shows b{text-align:right;overflow-wrap:anywhere;min-width:0}
+.stats .note{font-size:15px;margin:18px 0 0}
+.rew{padding-top:8px;padding-bottom:64px}
+.rew>h2{font-size:96px}
+.rew>.s{font-size:34px;margin:8px 0 30px}
+.stairs{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;align-items:end;list-style:none;margin:0;padding:0}
+.stairs li{display:flex;flex-direction:column;border-radius:20px;padding:26px 24px 28px;min-height:330px;justify-content:flex-start;color:#F6EFE1}
+.stairs .st1{background:#CF5407;color:#111010}
+.stairs .st2{background:#AE4503;min-height:400px}
+.stairs .st3{background:#111010;min-height:470px}
+.stairs .num{font-size:150px}
+.stairs .unit{font-size:30px}
+.stairs h3{font-size:42px;margin:22px 0 8px}
+.stairs p{margin:0;font-size:17px;line-height:1.45}
+.rew .note{margin:20px 0 0;font-weight:700}
 .help{margin-bottom:40px}
 .help>div{border-top:3px solid #111010;padding-top:18px}
 .help h2{font-size:50px;margin:0 0 10px}
@@ -242,6 +301,25 @@ nav{order:3}
 .two{grid-template-columns:1fr}
 .done .no{font-size:150px}
 .steps{grid-template-columns:1fr;gap:32px;padding-top:56px;padding-bottom:36px}
+.me{padding-top:12px}
+.mehead h1{font-size:76px}
+.mein{grid-template-columns:1fr;gap:34px}
+.total .n{font-size:120px}
+.total .w{font-size:32px}
+.atdoor{flex-direction:column;text-align:center}
+.lcf.stats h2{font-size:40px}
+.atdoor img{width:230px;height:230px}
+.rew{padding-bottom:44px}
+.rew>h2{font-size:80px}
+.rew>.s{font-size:28px;margin-bottom:22px}
+.stairs{grid-template-columns:1fr;gap:10px}
+.stairs li{padding:20px 20px 22px}
+.stairs li.st1,.stairs li.st2,.stairs li.st3{min-height:0}
+.done .ask-us a{display:block;font-size:16px}
+.stairs .st1{margin-right:48px}
+.stairs .st2{margin-right:24px}
+.stairs .num{font-size:110px}
+.stairs h3{margin-top:14px;font-size:36px}
 .priv{padding-bottom:56px}
 .help a{display:block;font-size:16px}
 .hero{min-height:0}
@@ -258,32 +336,35 @@ nav{order:3}
 <div class="lch">
 <h1 class="d">Listener<br>Card</h1>
 <p class="s">Your card for life.</p>
-<p class="lead">A printed card with your photo, your name, your listener number and your own QR. Sign up here and pick it up at a show.</p>
+<p class="lead">Your photo, your name, your listener number and your own QR, on a digital card with the shows you've been to. Want it printed too? Just ask.</p>
 <div class="card" aria-label="Preview of your Listener Card"><div class="cardin">
 <img src="logo-orange.svg" alt="Oscar Montoya" style="left:5.333cqw;top:3.048cqw;width:34.286cqw;height:16.286cqw">
-<div class="val" style="right:5.333cqw;top:7.048cqw;font-size:7.238cqw">Listener card</div>
+<div class="val t-title" style="right:5.333cqw;top:7.048cqw;font-size:7.238cqw">Listener card</div>
 <div class="slot" style="left:5.333cqw;top:22.095cqw;width:25.714cqw;height:34.286cqw;box-sizing:border-box;border-radius:1.714cqw;border:0.381cqw solid #16253B;overflow:hidden;display:flex;align-items:center;justify-content:center;font-family:'Barlow Condensed',sans-serif;font-weight:600;font-size:3.810cqw;color:#16253B">Fan photo</div>
-<div class="lab" style="left:34.857cqw;top:22.857cqw">name</div>
+<div class="lab t-name" style="left:34.857cqw;top:22.857cqw">name</div>
 <div class="val nm c1 ph" style="top:26.857cqw">Your</div>
 <div class="val nm c2 ph" style="top:33.524cqw">Name</div>
-<div class="lab" style="left:34.857cqw;top:43.619cqw">listener no.</div>
+<div class="lab t-no" style="left:34.857cqw;top:43.619cqw">listener no.</div>
 <div class="val num" style="left:34.857cqw;top:47.810cqw;font-size:7.619cqw;color:#CF5407">000</div>
-<div class="lab" style="left:53.905cqw;top:43.619cqw">on air since</div>
+<div class="lab t-since" style="left:53.905cqw;top:43.619cqw;width:18.095cqw;font-size:3.429cqw">on air since</div>
 <div class="val year" style="left:53.905cqw;top:47.810cqw;font-size:7.619cqw">2027</div>
 <img class="qr" src="listener-qr.svg" alt="" style="left:75.619cqw;top:22.857cqw;width:19.048cqw;height:19.048cqw;border:0.381cqw solid #16253B;border-radius:1.524cqw;background:#fff;box-sizing:border-box">
-<div style="left:75.619cqw;top:43.048cqw;width:19.048cqw;text-align:center;font-family:'Barlow Condensed',sans-serif;font-style:italic;font-weight:800;text-transform:uppercase;font-size:2.667cqw;color:#AE4503">Scan at shows</div>
+<div class="t-scan" style="left:75.238cqw;top:43.048cqw;width:19.810cqw;text-align:center;font-family:'Barlow Condensed',sans-serif;font-style:italic;font-weight:800;text-transform:uppercase;font-size:2.667cqw;color:#AE4503">Scan at shows</div>
 <img src="montoya-radio.png" alt="Montoya Radio" style="left:80.381cqw;top:50.476cqw;width:14.286cqw;height:auto">
 <div style="left:0;bottom:0;width:100%;height:2.286cqw;display:flex"><span style="flex:5;background:#CF5407"></span><span style="flex:2;background:#16253B"></span></div>
 </div></div>
 </div>
-<form id="lcf" class="lcf">
+<div class="lcf">
+<div class="tabs" role="tablist"><button type="button" role="tab" data-tab="signup" aria-selected="true">Sign up</button><button type="button" role="tab" data-tab="login" aria-selected="false">My card</button></div>
+<div data-panel="signup">
+<form id="lcf">
 <div class="ask">
-<h2 class="d">Sign up</h2>
 <label class="drop"><input type="file" name="photo" accept="image/*" required aria-label="Add your photo"><span class="thumb" aria-hidden="true">+</span>
 <span><b>Add your photo</b><small>A clear photo of your face. It goes on your card.</small></span></label>
 <div class="two"><label class="fld"><span>First name</span><input name="first" type="text" autocomplete="given-name" maxlength="40" required></label><label class="fld"><span>Last name</span><input name="last" type="text" autocomplete="family-name" maxlength="60" required></label></div>
 <label class="fld"><span>Email</span><input name="email" type="email" autocomplete="email" maxlength="120" required></label>
 <label class="fld"><span>City <i>(optional)</i></span><input name="city" type="text" autocomplete="address-level2" maxlength="60"></label>
+<div class="lang" role="radiogroup" aria-label="Language of your card and email"><b>Card and email language</b><div class="seg"><label><input type="radio" name="cardlang" value="en" checked><span>English</span></label><label><input type="radio" name="cardlang" value="es"><span>Castellano</span></label><label><input type="radio" name="cardlang" value="ca"><span>Català</span></label></div></div>
 <label class="chk"><input type="checkbox" name="age" required><span>I'm 14 or older.</span></label>
 <label class="chk"><input type="checkbox" name="privacy" required><span>I have read the <a href="#privacy">privacy notice</a> and agree to my details and photo being used to make and manage my Listener Card.</span></label>
 <label class="chk"><input type="checkbox" name="news"><span>Email me news about shows, new music and perks. (Optional)</span></label>
@@ -291,27 +372,78 @@ nav{order:3}
 <button class="b fk send" type="submit">Get my card</button>
 <p class="msg" role="status" aria-live="polite"></p>
 </div>
+</form>
 <div class="done">
 <h2 class="d">You're in!</h2>
 <p>Your listener number is</p>
 <div class="d no">000</div>
-<p class="sentmail">We've emailed you a confirmation.</p>
-<p>Your printed card will be waiting for you at a show. Get it scanned every time you come.</p>
+<p class="sentmail">We've emailed you a confirmation with your access code.</p>
+<p class="mycode">Access code: <strong></strong></p>
+<button class="b fk send seecard" type="button">See my digital card</button>
+<p>Want a physical card too? Reply to your welcome email and ask for it.</p>
 <p class="ask-us">Questions about your card? Write to <a href="mailto:listenercard@oscarmontoyamusic.com">listenercard@oscarmontoyamusic.com</a></p>
 </div>
+</div>
+<div data-panel="login" hidden>
+<form id="login">
+<p class="intro">Already have your card? Enter the access code from your email.</p>
+<label class="fld"><span>Access code</span><input name="access" type="text" maxlength="12" autocomplete="off" autocapitalize="characters" spellcheck="false" placeholder="ABCD-EFGH" required></label>
+<button class="b fk send" type="submit">Open my card</button>
+<p class="msg" role="status" aria-live="polite"></p>
 </form>
-</div></div>
+<form id="lost" class="lost">
+<p><strong>No code, or lost it?</strong> We'll email it to you.</p>
+<label class="fld"><span>Your email</span><input name="email" type="email" autocomplete="email" maxlength="120" required></label>
+<button class="b fo" type="submit">Send me my code</button>
+<p class="msg" role="status" aria-live="polite"></p>
+</form>
+</div>
+</div>
+</div>
+<div class="w me" id="me" hidden>
+<div class="mehead"><h1 class="d">Hi, <span class="who"></span></h1><button class="b fo out" type="button">Sign out</button></div>
+<div class="mein">
+<div>
+<img class="mycard" alt="Your Listener Card">
+<a class="b fk dl" download="listener-card.png" href="#">Download card</a>
+<div class="atdoor cr"><img class="myqr" alt="Your QR code"><p><strong>Show it at the door.</strong><br>Get this QR scanned at every show.</p></div>
+</div>
+<div class="lcf stats">
+<p class="total"><span class="d n">0</span><span class="d w">shows attended</span></p>
+<ul class="goals">
+<li data-goal="shout"><div><b class="d">Podcast shout-out</b><span></span></div><i><em style="width:0%"></em></i><small></small></li>
+<li data-goal="gift"><div><b class="d">Free collectible</b><span></span></div><i><em style="width:0%"></em></i></li>
+<li data-goal="merch"><div><b class="d">Free merch</b><span></span></div><i><em style="width:0%"></em></i></li>
+</ul>
+<h2 class="d">Your shows</h2>
+<ul class="shows"></ul>
+<p class="note">Rewards will change over time. Questions? <a href="mailto:listenercard@oscarmontoyamusic.com">listenercard@oscarmontoyamusic.com</a></p>
+</div>
+</div>
+</div>
+</div>
 <div class="cr">
 <ol class="w steps">
 <li><span class="d num">01</span><h2 class="d">Sign up</h2><p>Your name, your email and a photo. It takes one minute.</p></li>
-<li><span class="d num">02</span><h2 class="d">Pick it up</h2><p>Your printed card will be waiting at a show. First hand-out: 16 February 2027 at Robadors23, Barcelona.</p></li>
-<li><span class="d num">03</span><h2 class="d">Collect shows</h2><p>Bring your card to every show and get it scanned. The more shows you come to, the more rewards you get.</p></li>
+<li><span class="d num">02</span><h2 class="d">Get your card</h2><p>The digital one is ready right away. Want a physical card? Reply to your welcome email and ask for it. First hand-out: 16 February 2027 at Robadors23, Barcelona.</p></li>
+<li><span class="d num">03</span><h2 class="d">Collect shows</h2><p>At every show, get your QR scanned, from your phone or your physical card. The more shows you come to, the more rewards you get.</p></li>
 </ol>
+<div class="w rew">
+<h2 class="d">Rewards</h2>
+<p class="s">The more you come, the more you get.</p>
+<ol class="stairs">
+<li class="st1"><span class="d num">2</span><span class="d unit">shows</span><h3 class="d">Podcast shout-out</h3><p>You get a mention on the podcast. It recharges: every 2 shows, you're on it again.</p></li>
+<li class="st2"><span class="d num">10</span><span class="d unit">shows</span><h3 class="d">Free collectible</h3><p>A collectible, on the house.</p></li>
+<li class="st3"><span class="d num">20</span><span class="d unit">shows</span><h3 class="d">Free merch</h3><p>One piece of merch from a selection made by Oscar. To be announced.</p></li>
+</ol>
+<p class="note">Rewards will change in the future. This page will be kept up to date.</p>
+</div>
 <div class="w help"><div><h2 class="d">Questions?</h2><p>Anything about your Listener Card, write to <a href="mailto:listenercard@oscarmontoyamusic.com">listenercard@oscarmontoyamusic.com</a></p></div></div>
 <div class="w priv"><details id="privacy"><summary><span class="d n">Privacy notice</span></summary><div class="body">
 <p><strong>Who is responsible for your data:</strong> Òscar Montoya Garcia (Oscar Montoya), <a href="mailto:listenercard@oscarmontoyamusic.com">listenercard@oscarmontoyamusic.com</a>.</p>
-<p><strong>What is collected:</strong> your photo, first and last name, email, city (if you give it), your choices on this form, the date you signed up and, each time your card is scanned at a show, the date and the show.</p>
-<p><strong>What for:</strong> to make, print, hand out and manage your Listener Card, and to count the shows you come to so you can get rewards. Only if you tick the box, also to email you news about shows, music and perks.</p>
+<p><strong>What is collected:</strong> your photo, first and last name, email, city (if you give it), the language you pick, your choices on this form, the date you signed up and, each time your card is scanned at a show, the date and the show.</p>
+<p><strong>What for:</strong> to make, print, hand out and manage your Listener Card, to show it to you online, and to count the shows you come to so you can get rewards. Only if you tick the box, also to email you news about shows, music and perks.</p>
+<p><strong>Your access code:</strong> it opens your card and the list of shows you've been to, so keep it to yourself. This browser remembers it until you sign out.</p>
 <p><strong>Legal basis:</strong> your consent. You can withdraw it at any time by writing to <a href="mailto:listenercard@oscarmontoyamusic.com">listenercard@oscarmontoyamusic.com</a>.</p>
 <p><strong>Who else sees it:</strong> your data is stored in Google Workspace, which processes it on our behalf and may do so outside the European Union with the safeguards required by law. The company that prints the cards only gets what is printed on yours. Your data is never sold.</p>
 <p><strong>How long:</strong> while your card is active. Ask for it to be deleted and it will be.</p>
@@ -322,14 +454,31 @@ nav{order:3}
 <script src="qr.js"></script>
 <script src="card-render.js"></script>
 <script>(function(){
-var URL_="https://script.google.com/macros/s/AKfycbxSWbdGA1WEh71mDvF9bHaLzRCUAjQRGUNpJFXY40Cq82SRUzaoHQGq2RHcU9he6G3xvA/exec",MAIL="listenercard@oscarmontoyamusic.com",f=document.getElementById('lcf'),card=document.querySelector('.card'),btn=f.querySelector('.send'),msg=f.querySelector('.msg'),photo='';
+var URL_="https://script.google.com/macros/s/AKfycbxSWbdGA1WEh71mDvF9bHaLzRCUAjQRGUNpJFXY40Cq82SRUzaoHQGq2RHcU9he6G3xvA/exec",MAIL="listenercard@oscarmontoyamusic.com";
+var $=function(s,p){return (p||document).querySelector(s)};
+var box=$('.lch').parentNode.querySelector('.lcf'),f=$('#lcf'),card=$('.lch .card'),btn=$('.send',f),msg=$('.msg',f),photo='',mine='';
+var login=$('#login'),lost=$('#lost'),me=$('#me');
 var E=f.elements,q=function(s){return card.querySelector(s)};
-function say(t){msg.textContent=t||''}
-function fit(el){el.style.fontSize='';var r=el.clientWidth/el.scrollWidth;if(r<1)el.style.fontSize=(parseFloat(getComputedStyle(el).fontSize)*r*.98)+'px'}
+var store={get:function(){try{return localStorage.getItem('lc-access')||''}catch(e){return ''}},set:function(v){try{localStorage.setItem('lc-access',v)}catch(e){}},del:function(){try{localStorage.removeItem('lc-access')}catch(e){}}};
+function say(t,el,good){el=el||msg;el.textContent=t||'';el.classList.toggle('good',!!good)}
+function pad(n){return ('000'+n).slice(-Math.max(3,String(n).length))}
+function dashed(a){return a.slice(0,4)+'-'+a.slice(4)}
+function fit(el,base){el.style.fontSize=base||'';var r=el.clientWidth/el.scrollWidth;if(r<1)el.style.fontSize=(parseFloat(getComputedStyle(el).fontSize)*r*.98)+'px'}
 function name(el,v,empty){el.textContent=v.trim()||empty;el.classList.toggle('ph',!v.trim());fit(el)}
+function refit(){var en=E.cardlang.value==='en';fit(q('.c1'));fit(q('.c2'));fit(q('.t-scan'),en?'2.667cqw':'1.905cqw');fit(q('.t-since'),en?'3.429cqw':'3.048cqw')}
+function post(o){return fetch(URL_,{method:'POST',headers:{'Content-Type':'text/plain;charset=utf-8'},body:JSON.stringify(o)}).then(function(r){return r.json()})}
+function retry(o,left){return post(o).then(function(r){if(!r.ok)throw r;return r}).catch(function(e){if(left<2)throw e;return new Promise(function(ok){setTimeout(ok,1500)}).then(function(){return retry(o,left-1)})})}
+function tab(n){box.querySelectorAll('[data-tab]').forEach(function(b){b.setAttribute('aria-selected',String(b.dataset.tab===n))});box.querySelectorAll('[data-panel]').forEach(function(p){p.hidden=p.dataset.panel!==n})}
+box.querySelectorAll('[data-tab]').forEach(function(b){b.onclick=function(){tab(b.dataset.tab)}});
+
+// the language of the card: preselected from the phone, and the preview follows it
+function relabel(){var t=ListenerCard.text[E.cardlang.value];[['.t-title',t.title],['.t-name',t.name],['.t-no',t.no],['.t-since',t.since],['.t-scan',t.scan]].forEach(function(p){q(p[0]).textContent=p[1]});refit()}
+var own=(navigator.language||'').slice(0,2).toLowerCase();if(own==='es'||own==='ca')E.cardlang.value=own;relabel();
+f.querySelectorAll('[name=cardlang]').forEach(function(r){r.addEventListener('change',relabel)});
+
 E.first.addEventListener('input',function(){name(q('.c1'),this.value,'Your')});
 E.last.addEventListener('input',function(){name(q('.c2'),this.value,'Name')});
-addEventListener('resize',function(){fit(q('.c1'));fit(q('.c2'))});
+addEventListener('resize',refit);
 E.photo.addEventListener('change',function(){
 var file=this.files[0],input=this;if(!file)return;photo='';
 var u=URL.createObjectURL(file),im=new Image();
@@ -338,32 +487,73 @@ c.width=Math.round(im.naturalWidth*k);c.height=Math.round(im.naturalHeight*k);
 var x=c.getContext('2d');x.fillStyle='#fff';x.fillRect(0,0,c.width,c.height);x.drawImage(im,0,0,c.width,c.height);
 photo=c.toDataURL('image/jpeg',.85);URL.revokeObjectURL(u);say('');
 q('.slot').innerHTML='<img alt="Your photo" style="position:static;width:100%;height:100%;object-fit:cover;filter:grayscale(1) contrast(1.08)">';
-q('.slot img').src=photo;var t=f.querySelector('.thumb');t.style.backgroundImage='url('+photo+')';t.textContent='';
-f.querySelector('.drop b').textContent='Change photo'};
+q('.slot img').src=photo;var t=$('.thumb',f);t.style.backgroundImage='url('+photo+')';t.textContent='';
+$('.drop b',f).textContent='Change photo'};
 im.onerror=function(){URL.revokeObjectURL(u);input.value='';say('That file could not be opened. Please use a JPG or PNG photo.')};
 im.src=u});
-f.querySelector('a[href="#privacy"]').addEventListener('click',function(){document.getElementById('privacy').open=true});
+$('a[href="#privacy"]',f).addEventListener('click',function(){document.getElementById('privacy').open=true});
+
 function fail(code){btn.disabled=false;btn.textContent='Get my card';
-say(code==='exists'?'That email already has a Listener Card. Check your inbox, or write to '+MAIL+'.':'Something went wrong. Please try again, or write to '+MAIL+'.')}
-function post(o){return fetch(URL_,{method:'POST',headers:{'Content-Type':'text/plain;charset=utf-8'},body:JSON.stringify(o)}).then(function(r){return r.json()})}
-function retry(o,left){return post(o).then(function(r){if(!r.ok)throw r;return r}).catch(function(e){if(left<2)throw e;return new Promise(function(ok){setTimeout(ok,1500)}).then(function(){return retry(o,left-1)})})}
+say(code==='exists'?'That email already has a Listener Card. Open it from "My card", or write to '+MAIL+'.':'Something went wrong. Please try again, or write to '+MAIL+'.')}
 f.addEventListener('submit',function(e){e.preventDefault();
 if(!photo){say('Add your photo first.');return}
 if(!URL_){say('Sign-ups open very soon.');return}
 btn.disabled=true;btn.textContent='Sending…';say('');
-var first=E.first.value.trim(),last=E.last.value.trim();
-post({first:first,last:last,email:E.email.value,city:E.city.value,age:E.age.checked,privacy:E.privacy.checked,news:E.news.checked,website:E.website.value,photo:photo})
+var first=E.first.value.trim(),last=E.last.value.trim(),lang=E.cardlang.value;
+post({first:first,last:last,email:E.email.value,city:E.city.value,lang:lang,age:E.age.checked,privacy:E.privacy.checked,news:E.news.checked,website:E.website.value,photo:photo})
 .then(function(r){if(!r.ok){fail(r.error);return}
-var n=('000'+r.number).slice(-Math.max(3,String(r.number).length));
-function finish(){q('.num').textContent=n;f.querySelector('.no').textContent=n;
-if(r.mailed===false)f.querySelector('.sentmail').textContent='Keep a note of your number.';
-f.classList.add('sent');f.scrollIntoView({block:'nearest'})}
+var n=pad(r.number);
+function finish(){q('.num').textContent=n;$('.done .no',box).textContent=n;mine=r.access||'';
+$('.done .mycode',box).hidden=!mine;$('.seecard',box).hidden=!mine;if(mine)$('.done .mycode strong',box).textContent=dashed(mine);
+if(r.mailed===false)$('.sentmail',box).textContent='Keep a note of your number and your code.';
+box.classList.add('sent');$('.tabs',box).hidden=true;box.scrollIntoView({block:'nearest'})}
 if(!r.code){finish();return}
 btn.textContent='Making your card…';q('.year').textContent=r.year;q('.qr').src=ListenerCard.qrImage(r.code);
-return ListenerCard.draw({first:first,last:last,number:n,code:r.code,year:r.year,photo:photo})
+return ListenerCard.draw({first:first,last:last,number:n,code:r.code,year:r.year,lang:lang,photo:photo})
 .then(function(image){return retry({action:'card',code:r.code,image:image},3)})
 .catch(function(err){console.error('card not saved',err)}).then(finish)})
 .catch(function(){fail()})});
+
+// "My card"
+function render(r){
+var n=pad(r.number),img=$('.mycard',me),dl=$('.dl',me),total=r.events;
+$('.who',me).textContent=r.first;dl.hidden=true;img.removeAttribute('src');
+function put(src){img.src=src;dl.href=src;dl.download='listener-card-'+n+'.png';dl.hidden=false}
+if(r.card)put(r.card);else if(r.photo)ListenerCard.draw({first:r.first,last:r.last,number:n,code:r.code,year:r.year,lang:r.lang,photo:r.photo}).then(put).catch(function(e){console.error(e)});
+$('.myqr',me).src=ListenerCard.qrImage(r.code);
+$('.total .n',me).textContent=total;$('.total .w',me).textContent=total===1?'show attended':'shows attended';
+function goal(key,left,done,share){var li=$('[data-goal='+key+']',me);$('span',li).textContent=done||left+(left===1?' show to go':' shows to go');$('em',li).style.width=Math.min(100,share*100)+'%';return li}
+$('small',goal('shout',2-total%2,'',(total%2)/2)).textContent='Earned so far: '+Math.floor(total/2);
+goal('gift',10-total,total>=10?'Unlocked!':'',total/10);
+goal('merch',20-total,total>=20?'Unlocked!':'',total/20);
+var list=$('.shows',me),months=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];list.textContent='';
+r.shows.forEach(function(s){var li=document.createElement('li'),d=document.createElement('span'),b=document.createElement('b'),m=/^(\d{4})-(\d\d)-(\d\d)$/.exec(s.date);
+d.textContent=m?Number(m[3])+' '+months[m[2]-1]+' '+m[1]:s.date;b.textContent=s.name||'Live show';li.appendChild(d);li.appendChild(b);list.appendChild(li)});
+if(!r.shows.length){var li=document.createElement('li');li.textContent='None yet. Get your card scanned at your next show.';list.appendChild(li)}
+$('.lcin').hidden=true;me.hidden=false;scrollTo(0,0)}
+var lbtn=$('.send',login),lmsg=$('.msg',login);
+function open_(code){tab('login');login.elements.access.value=dashed(code);
+if(!URL_){say('Not switched on yet.',lmsg);return}
+lbtn.disabled=true;lbtn.textContent='Opening your card…';say('',lmsg);
+function back(){lbtn.disabled=false;lbtn.textContent='Open my card'}
+post({action:'login',access:code}).then(function(r){back();
+if(!r.ok){if(r.error==='access'){store.del();say('That code is not right. Check the email, or ask for it below.',lmsg)}else say('Something went wrong. Please try again.',lmsg);return}
+store.set(code);render(r)})
+.catch(function(){back();say('Your card could not be loaded. Check your connection and try again.',lmsg)})}
+login.addEventListener('submit',function(e){e.preventDefault();var c=this.elements.access.value.toUpperCase().replace(/[^A-Z0-9]/g,'');
+if(c.length!==8){say('The code has 8 characters, like ABCD-EFGH.',lmsg);return}open_(c)});
+lost.addEventListener('submit',function(e){e.preventDefault();var b=$('button',lost),m=$('.msg',lost),email=this.elements.email.value;
+if(!URL_){say('Not switched on yet.',m);return}
+b.disabled=true;say('',m);
+post({action:'resend',email:email}).then(function(r){b.disabled=false;
+say(r.ok?'If that email has a Listener Card, the code is on its way. Check your spam folder too.':'Check the email address and try again.',m,r.ok)})
+.catch(function(){b.disabled=false;say('No connection. Please try again.',m)})});
+$('.seecard',box).onclick=function(){if(mine)open_(mine)};
+$('.out',me).onclick=function(){store.del();location.reload()};
+function arrive(){var h=location.hash.match(/code=([A-Za-z0-9-]+)/);if(!h)return false;
+history.replaceState(null,'',location.pathname+location.search);var c=h[1].toUpperCase().replace(/-/g,'');if(c.length===8){open_(c);return true}return false}
+addEventListener('hashchange',arrive);
+if(!arrive()&&store.get())open_(store.get());
 })()</script>
 <footer class="or ft"><div class="w"><img class="flogo" src="logo-cream.svg" alt="Oscar Montoya"><div><a class="mail" href="mailto:oscar@oscarmontoyamusic.com">oscar@oscarmontoyamusic.com</a><p class="soc"><a href="https://instagram.com/oscarmontya">Instagram</a><a href="https://youtube.com/@oscarmontya">YouTube</a><a href="https://open.spotify.com/artist/04sZr1Lxh50orzt2omVZRU">Spotify</a></p></div></div></footer>
 </div>
